@@ -10,9 +10,13 @@ It may also be helpful to include an _unsorted subfolder for images that still n
 
 Depending on your workflow, within the “unsorted” subfolder you may create other subfolders as well, but when using a photo management application use the applications “flags” and/or “labels” functionality to identify photos which may need corrections or may be missing something.
 
-## File naming convention
+## File Naming Convention
 
-For file naming, aim for filenames that are both unique and descriptive. A recommended format is YYYYMMDD-<CameraModelOrIdentifier>-<SequentialNumber>, which preserves chronological order, helps prevent duplicates, and keeps each file easily.
+For file naming, aim for filenames that are both unique and descriptive. A recommended format is YYYYMMDD-CameraModelOrIdentifier-SequentialNumber, which preserves chronological order, helps prevent duplicates, and keeps each file easily. For example, say I have an image which was taken on November, 15 2025 using a Canon G9x, the filename could be set as:
+
+`20251115-G9x-00123.jpg`
+
+If a known date is not known, as might be the case when digitizing or scanning old family photographs, a different suffix could be used to denote that. Such as SCN-ScanSetIdentifier-SequentialNumber. Where ScanSetIdentifier could be used to link to a group of photographs in a box or other physical storage medium. Make sure that the physical storage medium is also labeled so that it can be linked back to the digital copies.
 
 Including a particular subject such as “birthday” in the filename may be helpful, but you may rather concentrate on describing the photo within the photo metadata itself.
 
