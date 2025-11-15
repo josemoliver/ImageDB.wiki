@@ -6,7 +6,7 @@ Organizing photo collections on a computer hard drive is easiest when you establ
 An approach can be to divide your entire collection into yearly folders (such as 2025, 2024, 2023) or into broad subject areas like work projects, academic topics, or personal categories. Let’s call these "top-tier" folders your “photo library folders”. 
 
 Within each “photo library folder”, subfolders can be prefixed with a date in the YYYY-MM-DD format to allow natural chronological sorting. 
-It may also be helpful to include an _unsorted subfolder for images that still need attention, whether they’re missing metadata or simply haven’t been categorized yet. Starting the subfolder name with an underscore keeps the “unsorted” folder on top when the subfolder is listed. 
+It may also be helpful to include an _unsorted subfolder for images that still need attention, whether they’re missing metadata or simply haven’t been categorized yet. Photos in the _unsorted folder will eventually be moved to another subfolder Starting the subfolder name with an underscore keeps the “unsorted” folder on top when the subfolder is listed. 
 
 ![Example photo collection folder structure](https://i.imgur.com/PwtP5VH.jpeg)
 
@@ -16,11 +16,13 @@ Depending on your workflow, within the “unsorted” subfolder you may create o
 
 ## File Naming Convention
 
-For file naming, aim for filenames that are both unique and descriptive. A recommended format is YYYYMMDD-CameraModelOrIdentifier-SequentialNumber, which preserves chronological order, helps prevent duplicates, and keeps each file easily. For example, say I have an image which was taken on November, 15 2025 using a Canon G9x, the filename could be set as:
+For file naming, aim for filenames that are both unique more than descriptive. A recommended format is YYYYMMDD-CameraModelOrIdentifier-SequentialNumber, which preserves chronological order, helps prevent duplicates names. For example, say I have an image which was taken on November, 15 2025 using a Canon G9x, the filename could be set as:
 
 `20251115-G9x-00123.jpg`
 
-If a known date is not known, as might be the case when digitizing or scanning old family photographs, a different suffix could be used to denote that. Such as SCN-ScanSetIdentifier-SequentialNumber. Where ScanSetIdentifier could be used to link to a group of photographs in a box or other physical storage medium. Make sure that the physical storage medium is also labeled so that it can be linked back to the digital copies. For example, a scanned image kept in a box or physical album labeled A101 can be named as:
+If a date is not known, as might be the case when digitizing or scanning old family photographs, a different suffix could be used to denote that. 
+
+Scanned images could use a nomenclature such as SCN-ScanSetIdentifier-SequentialNumber. Where ScanSetIdentifier could be used to link to a group of photographs in a box or other physical storage medium. Make sure that the physical storage medium is also labeled so that it can be linked back to the digital copies. For example, a scanned image kept in a box or physical album labeled A101 can be named as:
 
 `SCN-A101-00123.jpg`
 
