@@ -1,4 +1,5 @@
 **_Keep it neat and simple, let the photo management application do the heavy lifting._**
+![photo collection folder structure](https://github.com/josemoliver/ImageDB/blob/main/blob/Photo_Folder_Organization.png)
 
 Organizing photo collections on a computer hard drive is easiest when you establish a clear folder structure and consistent file-naming rules. It also helps when developing a backup strategy. While the filename and folder structure are not part of the embedded metadata, it does provide useful organization structure, think of these as the albums where photos are kept.
 
@@ -8,11 +9,14 @@ An approach can be to divide your entire collection into yearly folders (such as
 Within each “photo library folder”, subfolders can be prefixed with a date in the YYYY-MM-DD format to allow natural chronological sorting. 
 It may also be helpful to include an _unsorted subfolder for images that still need attention, whether they’re missing metadata or simply haven’t been categorized yet. Photos in the _unsorted folder will eventually be moved to another subfolder Starting the subfolder name with an underscore keeps the “unsorted” folder on top when the subfolder is listed. 
 
-![Example photo collection folder structure](https://i.imgur.com/PwtP5VH.jpeg)
+![Example photo collection folder structure](https://github.com/josemoliver/ImageDB/blob/main/blob/Photo_Folder_Structure.png)
 
 _Image 1 - Example Folder Structure_: "Top-level" photo library folders denote years while subfolder are are prefixed with dates. Note that for some folder which may span multiple dates "00" is used in as a day. Misc family photos are kept in a single subfolder for the year.
 
 Depending on your workflow, within the “unsorted” subfolder you may create other subfolders as well, but when using a photo management application use the applications “flags” and/or “labels” functionality to identify photos which may need corrections or may be missing something.
+
+![photo collection box](https://github.com/josemoliver/ImageDB/blob/main/blob/Photo_Archive_Box.png)
+
 
 ## File Naming Convention
 
