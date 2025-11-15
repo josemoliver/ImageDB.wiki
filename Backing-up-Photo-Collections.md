@@ -1,5 +1,7 @@
 The single nightmare for people with a large photo collection is when something goes wrong, either a disk drive failure, ransomware virus or a wrong key press which causes havoc. That is why, having backups is essential.
 
+![photo backup strategy](https://github.com/josemoliver/ImageDB/blob/main/blob/Photo_Backup_Strategy.png)
+
 ## 3-2-1
 The 3-2-1 Backup Strategy is a simple, time-tested rule designed to keep your data safe, even if something goes wrong with one of your storage locations. It states that you should keep three copies of your data, stored on two different types of media, with one copy kept off-site.
 This strategy helps ensure that your memories remain protected against accidental deletion, hardware failure, theft, or natural disasters:
