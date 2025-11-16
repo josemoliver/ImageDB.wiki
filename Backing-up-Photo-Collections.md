@@ -20,5 +20,7 @@ Following the suggested photo folder structure and file naming strategy mentione
 
 Having a unique filename for each of the image files also aids in retrieving the files from your backup. If you need to quickly revert a change for example, you can simply look up the file in your backup software for restoration.
 
+Also, make sure that your photo management application is saving the metadata back to the file so that your metadata editing efforts are not in vain. If possible, it would also be useful to back up your photo management application's database.
+
 ***
 Prior to updating a record on the Image table, ImageDB will copy the Exiftool Metadata table for archiving purposes to the MetadataHistory table. Particularly useful to figure out what metadata fields have been changed by your photo management software.
