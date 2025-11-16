@@ -1,4 +1,6 @@
 **_Keep it neat and simple, let the photo management application do the heavy lifting._**
+
+
 ![photo collection folder structure](https://github.com/josemoliver/ImageDB/blob/main/blob/Photo_Folder_Organization.png)
 
 Organizing photo collections on a computer hard drive is easiest when you establish a clear folder structure and consistent file-naming rules. It also helps when developing a backup strategy. While the filename and folder structure are not part of the embedded metadata, it does provide useful organization structure, think of these as the albums where photos are kept.
