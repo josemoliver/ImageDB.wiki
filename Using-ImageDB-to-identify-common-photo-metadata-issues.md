@@ -19,3 +19,10 @@ No copyright/usage information added. Incorrect photographer attribution when mu
 ## Conflicting Fields / Stripped Metadata 
 Same information written to EXIF, IPTC, and XMP—but not synchronized. Metadata is overwritten during export or editing as some software may not handle or respect file metadata accordingly. Some social platforms, messaging apps, or export settings remove EXIF/IPTC/XMP data entirely. Using multiple programs (e.g., Lightroom, DigiKam, Apple Photos) that write metadata differently can also lead to conflict.
 * Several views can be used to analyze the EXIF, IPTC and XMP metadata values are synchronized following the Metadata Working Group (MWG) specifications such as: **vTitles**, **vDescriptions**, **vDates**, **vCreator**, **vRights**, **vLegacy_IPTC_IMM** (These are IPTC-IMM fields, some applications still support them but are mostly obsolete as they have field size and character limitations).
+
+## People Tags
+People tags may be assigned to the wrong person or appear inconsistent, with multiple tags for one individual. Face regions can be invalidated by cropping or resizing images.
+
+* **vPeopleTag** count shows all People Tags in your photo collection, helping you spot duplicate names (e.g., John Doe and John E. Doe). It also displays tag date ranges, making it easier to find tagging errors, such as a tag assigned before a person was born.
+* **vRegionMistmatch** view compares the MWG AppliedToDimensions tag with actual image dimensions to check for consistency. Cropping or resizing without updating MWG regions can cause mismatches, leading to errors in face region interpretation.
+
