@@ -22,9 +22,11 @@ Depending on your workflow, within the “unsorted” subfolder you may create o
 
 ## File Naming Convention
 
-For file naming, aim for filenames that are both unique more than descriptive. A recommended format is YYYYMMDD-CameraModelOrIdentifier-SequentialNumber, which preserves chronological order, helps prevent duplicates names. For example, say I have an image which was taken on November, 15 2025 using a Canon G9x, the filename could be set as:
+For file naming, aim for filenames that are unique more than descriptive. A recommended format is YYYYMMDD-CameraModelOrIdentifier-SequentialNumber, which preserves chronological order, helps prevent duplicates names. For example, say I have an image which was taken on November, 15 2025 using a Canon G9x, the filename could be set as:
 
 `20251115-G9x-00123.jpg`
+
+Including camera or device identifier is useful if multiple devices are used. Say you and partner travel together and both have same iPhone. You may opt to use iPhone1 and iPhone2 in your filenames to differentiate.
 
 If a date is not known, as might be the case when digitizing or scanning old family photographs, a different suffix could be used to denote that. 
 
@@ -32,7 +34,9 @@ Scanned images could use a nomenclature such as SCN-ScanSetIdentifier-Sequential
 
 `SCN-A101-00123.jpg`
 
-Optionally, you may use a diffrent sufix to denote the physical medium, say for a scanned negative use instead "NEG_" or "SLD_" for a scanned slide.
+Optionally, you may use a diffrent sufix to denote the physical medium, say for a scanned negative use instead "NEG_", "SLD_" for a scanned slide, or "PRN_" for a photo print.
+
+The same base name (Example: PRN_A101-00123.jpg) with a prefix appended to the filename such as "-front" or "-back" could be used for when scanning two sides of a printed photograph.
 
 Including a particular subject such as “birthday” in the filename may be helpful, but you may rather concentrate on describing the photo within the photo metadata itself.
 
